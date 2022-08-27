@@ -8,4 +8,11 @@
 
 ## Need to read:
 - https://dl.acm.org/doi/abs/10.1145/3529754?casa_token=xrPWupCBt4oAAAAA:V_ArkfLZKhiDbHctIoNAh2wlg3w7_SHnd6BuOXD5fYqtPAGrJzXu2ebIuXlZ2Tz7zo8JhNPrfhwBGA
-- https://arxiv.org/pdf/2110.03179.pdf - no mention of bias; performance over different systems?
+- https://arxiv.org/pdf/2110.03179.pdf - HowSumm -> no mention of bias; performance over different systems?
+- https://aclanthology.org/L18-1509.pdf - corpora for summarization
+- /10.1016/j.eswa.2020.113679 - overview ??
+- /10.1145/3404835.3462846 - make use of lead bias to increase performance
+- https://arxiv.org/pdf/2005.00661.pdf
+- https://arxiv.org/pdf/2104.05938.pdf -> bias somewhat mentioned but not quantified
+- https://arxiv.org/pdf/1909.13705.pdf -> looks promising
+- https://arxiv.org/pdf/2104.06486.pdf -> dataset, not much mentioning of bias
