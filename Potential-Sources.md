@@ -8,3 +8,4 @@
 
 ## Need to read:
 - https://dl.acm.org/doi/abs/10.1145/3529754?casa_token=xrPWupCBt4oAAAAA:V_ArkfLZKhiDbHctIoNAh2wlg3w7_SHnd6BuOXD5fYqtPAGrJzXu2ebIuXlZ2Tz7zo8JhNPrfhwBGA
+- https://arxiv.org/pdf/2110.03179.pdf - no mention of bias; performance over different systems?
