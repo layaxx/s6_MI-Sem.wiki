@@ -20,3 +20,4 @@
 - https://arxiv.org/pdf/1608.07187.pdf -> biases in data
 - /10.1016/j.eswa.2020.114152 - new system, no mention of bias, does comp with lead-3 allow statements about layout bias?
 - https://arxiv.org/pdf/2106.02278.pdf -> new system + corpus, not much bias mentioned, halluzinations, 
+- https://paperswithcode.com/paper/a-large-scale-multi-document-summarization -> recent MDS corpus
