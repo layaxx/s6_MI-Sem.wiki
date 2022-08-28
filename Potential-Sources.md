@@ -16,3 +16,4 @@
 - https://arxiv.org/pdf/2104.05938.pdf -> bias somewhat mentioned but not quantified
 - https://arxiv.org/pdf/1909.13705.pdf -> looks promising
 - https://arxiv.org/pdf/2104.06486.pdf -> dataset, not much mentioning of bias
+- https://reader.elsevier.com/reader/sd/pii/S0950705120307875?token=8B0F54CDA7CF42A5D2DE2D76E96772FE3A017CA002D893C3FA1F92BE7B4113AE004E1301FD32D9CB507D62036E69AF21&originRegion=eu-west-1&originCreation=20220827215557 -> new system, uses ROUGE on three datasets, no mention of bias
