@@ -22,3 +22,6 @@
 - https://arxiv.org/pdf/2106.02278.pdf -> new system + corpus, not much bias mentioned, halluzinations, 
 - https://paperswithcode.com/paper/a-large-scale-multi-document-summarization -> recent MDS corpus
 - https://arxiv.org/pdf/2110.08499.pdf -> new system, evaluated on ROUGE with 6 datasets
+- https://aclanthology.org/2020.acl-main.326/ -> exposure bias + halluzinations
+- https://dl.acm.org/doi/10.1145/3404835.3462846 -> leveraging lead bias
+- https://openreview.net/forum?id=SkeHuCVFDr -> BERT Score, alternative metric
