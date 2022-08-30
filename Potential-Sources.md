@@ -12,7 +12,7 @@
 - [ ]https://aclanthology.org/L18-1509.pdf - corpora for summarization
 - [ ] /10.1016/j.eswa.2020.113679 - overview ??
 - [ ] /10.1145/3404835.3462846 - make use of lead bias to increase performance
-- [ ] https://arxiv.org/pdf/2005.00661.pdf
+- [ ] https://arxiv.org/pdf/2005.00661.pdf -> Hallucinations, look again
 - [ ] https://arxiv.org/pdf/2104.05938.pdf -> bias somewhat mentioned but not quantified
 - ~https://arxiv.org/pdf/1909.13705.pdf -> looks promising~ discarded, not about MDS
 
